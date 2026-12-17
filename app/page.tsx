@@ -31,7 +31,7 @@ const education = [
 export default function Home() {
   return <main>
     <header className="wrap flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
-      <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight">RA<span className="accent">.</span></a><div className="flex items-center gap-4 sm:hidden"><ThemeToggle /><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300">GitHub ↗</a></div></div>
+      <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight" aria-label="Richu Antony, home">RA<span className="accent" aria-hidden="true">.</span></a><div className="flex items-center gap-4 sm:hidden"><ThemeToggle /><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300" aria-label="Visit Richu Antony on GitHub (opens in a new tab)">GitHub ↗</a></div></div>
       <nav className="flex w-full gap-5 overflow-x-auto pb-2 text-xs text-zinc-400 sm:w-auto sm:pb-0 sm:text-sm" aria-label="Main navigation">
         <a className="shrink-0" href="#about">About</a><a className="shrink-0" href="#experience">Experience</a><a className="shrink-0" href="#work">Projects</a><a className="shrink-0" href="#skills">Skills</a><a className="shrink-0" href="#education">Education</a><a className="shrink-0" href="#contact">Contact</a>
       </nav>
@@ -39,7 +39,7 @@ export default function Home() {
     </header>
 
     <section id="home" className="wrap flex min-h-[78vh] flex-col justify-center py-24">
-      <div className="eyebrow mb-8 flex items-center gap-3"><span className="h-2 w-2 rounded-full bg-lime-300" /> Open to software engineering opportunities</div>
+      <div className="eyebrow mb-8 flex items-center gap-3"><span className="h-2 w-2 rounded-full bg-lime-300" aria-hidden="true" /> Open to software engineering opportunities</div>
       <p className="mb-5 text-sm text-zinc-400">Hello, I’m Richu Antony.</p>
       <h1 className="max-w-5xl text-5xl font-semibold leading-[1.02] tracking-[-.065em] sm:text-7xl md:text-8xl">Engineering<br />with <span className="accent">purpose.</span></h1>
       <p className="mt-8 max-w-3xl text-base leading-8 text-zinc-400 sm:text-lg">Full Stack, Mobile & Systems Software Engineer with 3+ years of experience building web applications, cross-platform mobile products, REST APIs and enterprise ERP systems.</p>
