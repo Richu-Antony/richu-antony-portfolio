@@ -29,12 +29,12 @@ const education = [
 
 export default function Home() {
   return <main>
-    <header className="wrap flex items-center justify-between py-6">
-      <a href="#home" className="font-semibold tracking-tight">RA<span className="accent">.</span></a>
-      <nav className="hidden gap-6 text-sm text-zinc-400 md:flex" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <header className="wrap flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight">RA<span className="accent">.</span></a><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300 sm:hidden">GitHub ↗</a></div>
+      <nav className="flex w-full gap-5 overflow-x-auto pb-2 text-xs text-zinc-400 sm:w-auto sm:pb-0 sm:text-sm" aria-label="Main navigation">
+        <a className="shrink-0" href="#about">About</a><a className="shrink-0" href="#experience">Experience</a><a className="shrink-0" href="#work">Projects</a><a className="shrink-0" href="#skills">Skills</a><a className="shrink-0" href="#education">Education</a><a className="shrink-0" href="#contact">Contact</a>
       </nav>
-      <a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300">GitHub ↗</a>
+      <a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="hidden text-sm text-zinc-300 sm:block">GitHub ↗</a>
     </header>
 
     <section id="home" className="wrap flex min-h-[78vh] flex-col justify-center py-24">
