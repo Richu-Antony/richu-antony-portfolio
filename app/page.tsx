@@ -29,7 +29,7 @@ const education = [
 ];
 
 export default function Home() {
-  return <main>
+  return <main id="main-content" tabIndex={-1}>\n    <a className="skip-link" href="#main-content">Skip to content</a>
     <header className="wrap flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
       <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight" aria-label="Richu Antony, home">RA<span className="accent" aria-hidden="true">.</span></a><div className="flex items-center gap-4 sm:hidden"><ThemeToggle /><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300" aria-label="Visit Richu Antony on GitHub (opens in a new tab)">GitHub ↗</a></div></div>
       <nav className="flex w-full gap-5 overflow-x-auto pb-2 text-xs text-zinc-400 sm:w-auto sm:pb-0 sm:text-sm" aria-label="Main navigation">
