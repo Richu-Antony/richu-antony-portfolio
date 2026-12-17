@@ -31,7 +31,7 @@ const education = [
 export default function Home() {
   return <main>
     <header className="wrap flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
-      <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight">RA<span className="accent">.</span></a><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300 sm:hidden">GitHub ↗</a></div>
+      <div className="flex items-center justify-between"><a href="#home" className="font-semibold tracking-tight">RA<span className="accent">.</span></a><div className="flex items-center gap-4 sm:hidden"><ThemeToggle /><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300">GitHub ↗</a></div></div>
       <nav className="flex w-full gap-5 overflow-x-auto pb-2 text-xs text-zinc-400 sm:w-auto sm:pb-0 sm:text-sm" aria-label="Main navigation">
         <a className="shrink-0" href="#about">About</a><a className="shrink-0" href="#experience">Experience</a><a className="shrink-0" href="#work">Projects</a><a className="shrink-0" href="#skills">Skills</a><a className="shrink-0" href="#education">Education</a><a className="shrink-0" href="#contact">Contact</a>
       </nav>
