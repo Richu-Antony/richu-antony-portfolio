@@ -117,3 +117,57 @@ button:focus-visible,
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* High-contrast action buttons */
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 48px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.button-primary {
+  background: #c6f36b;
+  color: #10140b;
+  border-color: #c6f36b;
+}
+.button-primary:hover {
+  background: #d7ff83;
+  border-color: #d7ff83;
+  color: #10140b;
+}
+.button-secondary {
+  background: #202820;
+  color: #ffffff;
+  border-color: #657260;
+}
+.button-secondary:hover {
+  background: #303d2e;
+  color: #ffffff;
+  border-color: #a5b39d;
+}
+:root[data-theme="light"] .button-secondary {
+  background: #ffffff;
+  color: #171b16;
+  border-color: #667260;
+}
+:root[data-theme="light"] .button-secondary:hover {
+  background: #edf2e7;
+  color: #11160f;
+  border-color: #3f5035;
+}
+.button-primary:focus-visible,
+.button-secondary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
