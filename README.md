@@ -1,20 +1,26 @@
 # Richu Antony — Portfolio
 
-Responsive personal portfolio built with Next.js 15, React 19, TypeScript and Tailwind CSS v4.
+Responsive personal portfolio built with Next.js 16, React 19, TypeScript and Tailwind CSS v4.
+
+## Requirements
+
+- Node.js 20.9 or newer
+- pnpm 10.26.1 (managed through the `packageManager` field)
 
 ## Getting started
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Open http://localhost:3000.
 
-## Build
+## Production build
 
 ```bash
-npm run build
+pnpm build
+pnpm start
 ```
 
 ## Before publishing
