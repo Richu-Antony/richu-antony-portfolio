@@ -45,8 +45,8 @@ export default function Home() {
       <h1 className="max-w-5xl text-5xl font-semibold leading-[1.02] tracking-[-.065em] sm:text-7xl md:text-8xl">Engineering<br />with <span className="accent">purpose.</span></h1>
       <p className="mt-8 max-w-3xl text-base leading-8 text-zinc-400 sm:text-lg">Full Stack, Mobile & Systems Software Engineer with 3+ years of experience building web applications, cross-platform mobile products, REST APIs and enterprise ERP systems.</p>
       <div className="mt-10 flex flex-wrap gap-4">
-        <a href="#work" className="inline-flex items-center gap-3 rounded-full bg-lime-300 px-6 py-3 text-sm font-semibold text-zinc-950">Explore my work <ArrowUpRight size={17} /></a>
-        <a href="#contact" className="inline-flex items-center gap-3 rounded-full border border-white/15 px-6 py-3 text-sm">Get in touch <ArrowDownRight size={17} /></a>
+        <a href="#work" className="button-primary">Explore my work <ArrowUpRight size={17} /></a>
+        <a href="#contact" className="button-secondary">Get in touch <ArrowDownRight size={17} /></a>
       </div>
       <div className="mt-20 grid max-w-3xl grid-cols-2 gap-6 border-t border-white/10 pt-6 sm:grid-cols-3">
         <div><div className="text-3xl font-semibold">3<span className="accent">+</span></div><div className="mt-1 text-xs text-zinc-500">Years of experience</div></div>
@@ -103,7 +103,7 @@ export default function Home() {
       <div className="eyebrow">06 / Contact</div><h2 className="section-title">Have a good problem?<br /><span className="accent">Let’s solve it.</span></h2>
       <p className="max-w-xl leading-7 text-zinc-400">I’m open to software engineering opportunities, interesting collaborations and conversations about building useful products.</p>
       <div className="mt-8 flex flex-wrap gap-3">
-        <a href="mailto:richuantony38@gmail.com" className="inline-flex items-center gap-3 rounded-full bg-lime-300 px-6 py-3 font-semibold text-zinc-950"><Mail size={17} /> Email me <ArrowUpRight size={16} /></a>
+        <a href="mailto:richuantony38@gmail.com" className="button-primary"><Mail size={17} /> Email me <ArrowUpRight size={16} /></a>
         <a href="tel:+919188793094" className="inline-flex items-center gap-3 rounded-full border border-white/15 px-6 py-3 text-sm"><Phone size={17} /> +91 9188793094</a>
       </div>
       <div className="mt-10 flex gap-5 text-sm text-zinc-400"><a className="inline-flex items-center gap-2" href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a></div>
