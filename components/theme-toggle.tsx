@@ -14,7 +14,7 @@ export function ThemeToggle() {
   const isDark = mounted && resolvedTheme === "dark";
 
   return (
-    <label className="theme-toggle" aria-label="Toggle light and dark theme">
+    <div className="theme-toggle">
       <Sun size={15} aria-hidden="true" />
       <Switch.Root
         checked={isDark}
@@ -26,6 +26,6 @@ export function ThemeToggle() {
         <Switch.Thumb className="theme-switch-thumb" />
       </Switch.Root>
       <Moon size={15} aria-hidden="true" />
-    </label>
+    </div>
   );
 }
