@@ -1,4 +1,5 @@
 import { ArrowDownRight, ArrowUpRight, Github, Mail, Phone, MapPin } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const skillGroups = [
   { title: "Languages & frameworks", items: ["PHP", "CodeIgniter 4", ".NET", "Node.js", "FastAPI", "React", "Next.js", "Angular", "Flutter", "React Native", "Dart", "Java", "Kotlin", "TypeScript", "JavaScript", "Python", "C", "SQL"] },
@@ -34,7 +35,7 @@ export default function Home() {
       <nav className="flex w-full gap-5 overflow-x-auto pb-2 text-xs text-zinc-400 sm:w-auto sm:pb-0 sm:text-sm" aria-label="Main navigation">
         <a className="shrink-0" href="#about">About</a><a className="shrink-0" href="#experience">Experience</a><a className="shrink-0" href="#work">Projects</a><a className="shrink-0" href="#skills">Skills</a><a className="shrink-0" href="#education">Education</a><a className="shrink-0" href="#contact">Contact</a>
       </nav>
-      <a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="hidden text-sm text-zinc-300 sm:block">GitHub ↗</a>
+      <div className="hidden items-center gap-4 sm:flex"><ThemeToggle /><a href="https://github.com/Richu-Antony" target="_blank" rel="noreferrer" className="text-sm text-zinc-300">GitHub ↗</a></div>
     </header>
 
     <section id="home" className="wrap flex min-h-[78vh] flex-col justify-center py-24">
